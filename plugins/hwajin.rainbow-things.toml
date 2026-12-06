@@ -1,0 +1,6 @@
+repository = "https://github.com/hwajin-me/openidea-rainbow-things"
+
+[[versions]]
+version = "0.13.0"
+package = "https://github.com/hwajin-me/openidea-rainbow-things/releases/download/v0.13.0/hwajin.rainbow-things-0.13.0.oiplugin"
+sha256 = "723f7d5c297d0629237eda022407c3448e8a0639b0dc12036a9dda07a7ce99eb"
