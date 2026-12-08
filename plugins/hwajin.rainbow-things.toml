@@ -14,3 +14,8 @@ sha256 = "52fe5dda16d84a4d2bef601562357e0c4e1b5cacefd022ba29f373e5cd9f41d9"
 version = "0.14.7"
 package = "https://github.com/hwajin-me/openidea-rainbow-things/releases/download/v0.14.7/hwajin.rainbow-things-0.14.7.oiplugin"
 sha256 = "62d242ee4da7078a73eefd40383267f385a444907d00cbfd57a5730e5c985e41"
+
+[[versions]]
+version = "0.14.8"
+package = "https://github.com/hwajin-me/openidea-rainbow-things/releases/download/v0.14.8/hwajin.rainbow-things-0.14.8.oiplugin"
+sha256 = "e9ca5d0f1978033075ce1c62691382810cec49f38f32d3bc489b1623c3347d6b"
